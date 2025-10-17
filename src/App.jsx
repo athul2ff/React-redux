@@ -2,8 +2,9 @@ import { useState } from 'react'
 import './App.css'
 import CakeContainer from './components/CakeContainer'
 import { Provider } from 'react-redux'
-import store from './redux/store'
+import store from './redux-toolkit/store'
 import IceCreamContainer from './components/IceCreamContainer'
+import RestockCake from './components/RestockCake'
 
 
 function App() {
@@ -12,7 +13,8 @@ function App() {
     <>
       <Provider store={store}>
         {/* <CakeContainer /> */}
-        <IceCreamContainer/>
+        {/* <IceCreamContainer/> */}
+        <RestockCake/>
       </Provider>
     </>
   )
